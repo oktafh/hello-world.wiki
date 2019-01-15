@@ -1,3 +1,4 @@
+TEST
 1.	Gunakan Katalon Terbaru, upgrade akan didiskusikan.
 2.	“Test Cases” : Folder Structure 
 a.	Terdiri dari 2 folder utama: Screens dan Scenarios (Screens berisi flow aplikasi pada halaman tersebut, sedangkan Scenarios berisi flow urutan Screen yang dijalankan)
